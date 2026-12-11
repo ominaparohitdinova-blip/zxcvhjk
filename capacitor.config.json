@@ -1,0 +1,8 @@
+{
+  "appId": "com.neondrift.openworld",
+  "appName": "Neon Drift Open World",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
